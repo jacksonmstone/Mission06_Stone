@@ -1,0 +1,13 @@
+@model Movie
+
+@{
+    ViewData["Title"] = "Movie Saved";
+}
+
+<h1 class="mb-3">Movie Saved</h1>
+<p>
+    <strong>@Model.Title</strong> was added to the collection.
+</p>
+<p>
+    <a asp-controller="Movie" asp-action="Collection">View Collection</a>
+</p>
